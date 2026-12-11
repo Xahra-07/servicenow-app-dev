@@ -1,6 +1,6 @@
-# ServiceNow App Development Backup
+# ServiceNow App Development
 
-Public backup repository for **ServiceNow App Development Program** applications, XML Update Sets, Studio Source Control branches, scripting practice, and architecture notes so no build is lost to PDI hibernation.
+Public repository for **ServiceNow App Development Program** applications, XML Update Sets, Studio Source Control branches, scripting practice, and architecture notes so no build is lost to PDI hibernation.
 
 ## Recommended Structure
 * **Studio Source Control (Scoped Apps):** Link each scoped application from **ServiceNow Studio → Source Control → Link to Source Control** onto its own dedicated branch (e.g., `app/<scoped-app-name>`). Never overwrite `main` directly from Studio if keeping multiple apps in one repo—or use one branch per scoped app.
